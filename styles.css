@@ -33,22 +33,43 @@ body {
 .movie-section{
     width: 99vw;
     height: 100vh;
-    display:block;
+    display:flex;
 }
 
 img{
-    display: inline-block;
     width: 49vw;
     height: 100%;
 }
 
 .info-section{
-    display: inline-block;
+    /* display: inline-block; */
     width: 49vw;
-    background-color: pink
+    background-color: pink;
 }
 
 .picture-section{
     display: inline-block;
     width: 49vw;
+}
+
+.img-styles{
+    width: 25vw;
+    height:25vh;
+}
+
+.flex-container{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+    gap: 30px;
+    height: 100vh;
+    width: 100vw;
+}
+
+
+.flex-rows{
+    display: flex;
+    align-items:center;
+    gap:40px;
 }
